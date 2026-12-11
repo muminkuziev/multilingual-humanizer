@@ -1,10 +1,10 @@
-# Multilingual Humanizer: humanize AI text in 11 languages
+# Multilingual Humanizer: humanize AI text in 13 languages
 
 **[Oʻzbekcha](README.uz.md) · [Русский](README.ru.md) · English**
 
-![languages](https://img.shields.io/badge/languages-11-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![Claude skill](https://img.shields.io/badge/Claude-skill-orange)
+![languages](https://img.shields.io/badge/languages-13-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![Claude skill](https://img.shields.io/badge/Claude-skill-orange)
 
-**Uzbek · Russian · Turkish · Arabic · Kazakh · German · Polish · Italian · French · Spanish · Icelandic** — and one file per new language.
+**Uzbek · Russian · Turkish · Arabic · Kazakh · German · Polish · Italian · French · Spanish · Icelandic · Bulgarian · Romanian** — and one file per new language.
 
 A free, open-source **AI text humanizer** for Claude. It rewrites ChatGPT-, Claude- or machine-translated text in **any language** so it reads like a person wrote it, and it keeps every fact, name, number and link unchanged.
 
@@ -14,7 +14,7 @@ Created by **Mumin Kuziev** · [Telegram](https://t.me/founder_mk) · MIT Licens
 
 Most "humanizer" tools only know English tells. In other languages AI text gives itself away differently: English calques ("plays a key role", "don't hesitate to contact us"), bureaucratic style, wrong quotation marks, a dash in every sentence, the wrong level of politeness. Multilingual Humanizer keeps one set of structural rules for every language and adds a small pack per language.
 
-## Languages (11)
+## Languages (13)
 
 | Code | Language | Status |
 |---|---|---|
@@ -29,6 +29,8 @@ Most "humanizer" tools only know English tells. In other languages AI text gives
 | `fr` | Français | v1.0 |
 | `es` | Español | v1.0 |
 | `is` | Íslenska | v0.9 |
+| `bg` | Български | v1.0 |
+| `ro` | Română | v1.0 |
 
 Packs marked "native review recommended" in their header were written carefully but still need a native editor's pass. Pull requests from native speakers are welcome.
 
@@ -84,6 +86,8 @@ or just: "Humanize this letter", "Сделай текст более живым"
 | fr | Cela fait du sens et vous permet de… | Cela a du sens : vous pouvez… |
 | es | Hace sentido. No dude en contactarnos | Tiene sentido. Si tiene dudas, escríbame |
 | is | Ekki hika við að hafa samband! | Sendu mér línu ef eitthvað er óljóst. |
+| bg | Не се колебайте да се свържете с нас! | Пишете ми, ако имате въпроси. |
+| ro | Face sens și vă permite să… | Are sens: puteți… |
 
 Every pack has a full before/after sales letter in [`languages/`](languages/).
 
@@ -118,6 +122,8 @@ Native speakers are the most valuable contributors: review a pack, add real exam
 | Français | humaniser un texte IA, rendre un texte ChatGPT naturel |
 | Español | humanizar texto de IA, hacer que un texto de ChatGPT suene humano |
 | Íslenska | gera texta frá gervigreind mannlegri |
+| Български | очовечаване на текст от ИИ, текст от ChatGPT да звучи естествено |
+| Română | umanizare text AI, text ChatGPT care sună natural |
 
 Website: https://muminkuziev.github.io/multilingual-humanizer/
 

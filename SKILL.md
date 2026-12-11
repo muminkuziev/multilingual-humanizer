@@ -3,7 +3,7 @@ name: multilingual-humanizer
 description: |
   Rewrite AI-sounding text in any language so it reads like a person wrote it,
   without changing facts. Universal rules plus language packs (uz, ru, tr, ar, kk,
-  de, pl, it, fr, es, is). Use for letters, posts, proposals, site copy and reviews of
+  de, pl, it, fr, es, is, bg, ro). Use for letters, posts, proposals, site copy and reviews of
   machine-written or machine-translated prose.
 license: MIT
 metadata:
@@ -21,7 +21,7 @@ The skill has two layers:
 
 ## Step 0. Pick the language pack
 
-Detect the language of the text. Read `languages/<code>.md` (ISO 639-1 code: `uz`, `ru`, `tr`, `ar`, `kk`, `de`, `pl`, `it`, `fr`, `es`, `is`, …). If the text mixes languages, read every matching pack. If no pack exists, use the universal patterns only and tell the user which language had no pack.
+Detect the language of the text. Read `languages/<code>.md` (ISO 639-1 code: `uz`, `ru`, `tr`, `ar`, `kk`, `de`, `pl`, `it`, `fr`, `es`, `is`, `bg`, `ro`, …). If the text mixes languages, read every matching pack. If no pack exists, use the universal patterns only and tell the user which language had no pack.
 
 Language packs override universal rules where they conflict (for example, Russian typography wants « » and a real dash in some places; German keeps its long compound nouns).
 

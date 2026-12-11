@@ -1,4 +1,4 @@
-# Multilingual Humanizer: AI matnni 11 tilda insoniylashtirish
+# Multilingual Humanizer: AI matnni 13 tilda insoniylashtirish
 
 **Oʻzbekcha · [Русский](README.ru.md) · [English](README.md)**
 
@@ -10,9 +10,9 @@ Muallif: **Mumin Kuziev** · [Telegram](https://t.me/founder_mk) · MIT litsenzi
 
 Koʻp "humanizer"lar faqat ingliz tilini biladi. Boshqa tillarda AI matni boshqacha fosh boʻladi: inglizcha kalkalar ("muhim rol oʻynaydi", "bemalol murojaat qiling"), idoraviy uslub, notoʻgʻri qoʻshtirnoq, har gapda tire, notoʻgʻri hurmat darajasi. Bu skillda barcha tillar uchun bitta umumiy qoidalar toʻplami va har bir til uchun alohida paket bor.
 
-## Tillar (11)
+## Tillar (13)
 
-oʻzbek, rus, turk, arab, qozoq, nemis, polyak, italyan, fransuz, ispan, island. Roʻyxat va holati: [README.md](README.md).
+oʻzbek, rus, turk, arab, qozoq, nemis, polyak, italyan, fransuz, ispan, island, bolgar, rumin. Roʻyxat va holati: [README.md](README.md).
 
 ## Oʻrnatish
 

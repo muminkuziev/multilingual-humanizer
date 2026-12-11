@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Multilingual Humanizer: humanize AI text in 11 languages (free Claude skill)</title>
-<meta name="description" content="Free open-source AI text humanizer for Claude. Makes ChatGPT and Claude text sound human in Uzbek, Russian, Turkish, Arabic, Kazakh, German, Polish, Italian, French, Spanish and Icelandic. Keeps facts unchanged.">
-<meta name="keywords" content="AI humanizer, humanize AI text, Claude skill, очеловечить текст ИИ, хьюманайзер, AI matnni insoniylashtirish, yapay zeka metni insanlaştırma, أنسنة النصوص, KI-Text menschlich, humanizacja tekstu AI, umanizzare testo IA, humaniser texte IA, humanizar texto IA">
+<title>Multilingual Humanizer: humanize AI text in 13 languages (free Claude skill)</title>
+<meta name="description" content="Free open-source AI text humanizer for Claude. Makes ChatGPT and Claude text sound human in Uzbek, Russian, Turkish, Arabic, Kazakh, German, Polish, Italian, French, Spanish, Icelandic, Bulgarian and Romanian. Keeps facts unchanged.">
+<meta name="keywords" content="AI humanizer, humanize AI text, Claude skill, очеловечить текст ИИ, хьюманайзер, AI matnni insoniylashtirish, yapay zeka metni insanlaştırma, أنسنة النصوص, KI-Text menschlich, humanizacja tekstu AI, umanizzare testo IA, humaniser texte IA, humanizar texto IA, очовечаване на текст ИИ, umanizare text AI">
 <meta name="author" content="Mumin Kuziev">
 <link rel="canonical" href="https://muminkuziev.github.io/multilingual-humanizer/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Multilingual Humanizer: humanize AI text in 11 languages">
-<meta property="og:description" content="Free Claude skill that removes AI writing patterns in 11 languages. One file per new language.">
+<meta property="og:title" content="Multilingual Humanizer: humanize AI text in 13 languages">
+<meta property="og:description" content="Free Claude skill that removes AI writing patterns in 13 languages. One file per new language.">
 <meta property="og:url" content="https://muminkuziev.github.io/multilingual-humanizer/">
 <meta property="og:image" content="https://muminkuziev.github.io/multilingual-humanizer/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://muminkuziev.github.io/multilingual-humanizer/og.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Multilingual Humanizer","description":"Claude skill that humanizes AI-generated text in 11 languages.","codeRepository":"https://github.com/muminkuziev/multilingual-humanizer","license":"https://opensource.org/licenses/MIT","programmingLanguage":"Markdown","author":{"@type":"Person","name":"Mumin Kuziev","url":"https://t.me/founder_mk"},"inLanguage":["uz","ru","tr","ar","kk","de","pl","it","fr","es","is","en"]}
+{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Multilingual Humanizer","description":"Claude skill that humanizes AI-generated text in 13 languages.","codeRepository":"https://github.com/muminkuziev/multilingual-humanizer","license":"https://opensource.org/licenses/MIT","programmingLanguage":"Markdown","author":{"@type":"Person","name":"Mumin Kuziev","url":"https://t.me/founder_mk"},"inLanguage":["uz","ru","tr","ar","kk","de","pl","it","fr","es","is","bg","ro","en"]}
 </script>
 <style>
 :root{--ink:#16181d;--mute:#5b6270;--line:#e4e6eb;--acc:#1f6feb;--bg:#fbfbfa}
@@ -38,9 +38,9 @@ footer{margin-top:56px;color:var(--mute);font-size:14px}a{color:var(--acc)}
 <body>
 <main>
 <h1>Multilingual Humanizer</h1>
-<p class="lead">A free, open-source AI text humanizer for Claude. It rewrites ChatGPT-, Claude- or machine-translated text in 11 languages so it reads like a person wrote it, and keeps every fact, name, number and link.</p>
+<p class="lead">A free, open-source AI text humanizer for Claude. It rewrites ChatGPT-, Claude- or machine-translated text in 13 languages so it reads like a person wrote it, and keeps every fact, name, number and link.</p>
 <a class="btn" href="https://github.com/muminkuziev/multilingual-humanizer">View on GitHub</a><a class="btn alt" href="https://github.com/muminkuziev/multilingual-humanizer/releases">Download</a>
-<div class="langs"><span lang="uz">Oʻzbek</span><span lang="ru">Русский</span><span lang="tr">Türkçe</span><span lang="ar" dir="rtl">العربية</span><span lang="kk">Қазақ</span><span lang="de">Deutsch</span><span lang="pl">Polski</span><span lang="it">Italiano</span><span lang="fr">Français</span><span lang="es">Español</span><span lang="is">Íslenska</span></div>
+<div class="langs"><span lang="uz">Oʻzbek</span><span lang="ru">Русский</span><span lang="tr">Türkçe</span><span lang="ar" dir="rtl">العربية</span><span lang="kk">Қазақ</span><span lang="de">Deutsch</span><span lang="pl">Polski</span><span lang="it">Italiano</span><span lang="fr">Français</span><span lang="es">Español</span><span lang="is">Íslenska</span><span lang="bg">Български</span><span lang="ro">Română</span></div>
 
 <h2>Why another humanizer?</h2>
 <p>Most humanizers only know English AI tells. In other languages AI text gives itself away differently: English calques, officialese, the wrong quotation marks, a dash in every sentence, the wrong level of politeness. This skill has one set of universal rules plus a pack for each language. Adding a language is one Markdown file.</p>
@@ -59,6 +59,8 @@ footer{margin-top:56px;color:var(--mute);font-size:14px}a{color:var(--acc)}
 <tr><td>fr</td><td class="bad" lang="fr">Cela fait du sens et vous permet de…</td><td class="good" lang="fr">Cela a du sens : vous pouvez…</td></tr>
 <tr><td>es</td><td class="bad" lang="es">Hace sentido. No dude en contactarnos</td><td class="good" lang="es">Tiene sentido. Si tiene dudas, escríbame</td></tr>
 <tr><td>is</td><td class="bad" lang="is">Ekki hika við að hafa samband!</td><td class="good" lang="is">Sendu mér línu ef eitthvað er óljóst.</td></tr>
+<tr><td>bg</td><td class="bad" lang="bg">Не се колебайте да се свържете с нас!</td><td class="good" lang="bg">Пишете ми, ако имате въпроси.</td></tr>
+<tr><td>ro</td><td class="bad" lang="ro">Face sens și vă permite să…</td><td class="good" lang="ro">Are sens: puteți…</td></tr>
 </table>
 
 <h2>Install in one minute</h2>
@@ -73,8 +75,8 @@ footer{margin-top:56px;color:var(--mute);font-size:14px}a{color:var(--acc)}
 <p lang="tr">Yapay zekâ metnini insanlaştırmak için ücretsiz Claude becerisi. Rakamlar ve isimler değişmez.</p>
 <h2 lang="ar" dir="rtl">بالعربية</h2>
 <p lang="ar" dir="rtl">أداة مجانية لأنسنة نصوص الذكاء الاصطناعي وجعلها طبيعية، مع الحفاظ على الحقائق والأرقام.</p>
-<h2>Deutsch · Polski · Italiano · Français · Español</h2>
-<p><span lang="de">KI-Text menschlich klingen lassen.</span> <span lang="pl">Humanizacja tekstu AI.</span> <span lang="it">Umanizzare un testo IA.</span> <span lang="fr">Humaniser un texte IA.</span> <span lang="es">Humanizar texto de IA.</span></p>
+<h2>Deutsch · Polski · Italiano · Français · Español · Български · Română</h2>
+<p><span lang="de">KI-Text menschlich klingen lassen.</span> <span lang="pl">Humanizacja tekstu AI.</span> <span lang="it">Umanizzare un testo IA.</span> <span lang="fr">Humaniser un texte IA.</span> <span lang="es">Humanizar texto de IA.</span> <span lang="bg">Очовечаване на текст от ИИ.</span> <span lang="ro">Umanizare text AI.</span></p>
 
 <footer>Created by <a href="https://t.me/founder_mk">Mumin Kuziev</a> · MIT License · <a href="https://github.com/muminkuziev/multilingual-humanizer/blob/main/CONTRIBUTING.md">Add your language</a></footer>
 </main>
