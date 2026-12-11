@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multilingual Humanizer: humanize AI text in 11 languages (free Claude skill)</title>
+<meta name="description" content="Free open-source AI text humanizer for Claude. Makes ChatGPT and Claude text sound human in Uzbek, Russian, Turkish, Arabic, Kazakh, German, Polish, Italian, French, Spanish and Icelandic. Keeps facts unchanged.">
+<meta name="keywords" content="AI humanizer, humanize AI text, Claude skill, очеловечить текст ИИ, хьюманайзер, AI matnni insoniylashtirish, yapay zeka metni insanlaştırma, أنسنة النصوص, KI-Text menschlich, humanizacja tekstu AI, umanizzare testo IA, humaniser texte IA, humanizar texto IA">
+<meta name="author" content="Mumin Kuziev">
+<link rel="canonical" href="https://muminkuziev.github.io/multilingual-humanizer/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Multilingual Humanizer: humanize AI text in 11 languages">
+<meta property="og:description" content="Free Claude skill that removes AI writing patterns in 11 languages. One file per new language.">
+<meta property="og:url" content="https://muminkuziev.github.io/multilingual-humanizer/">
+<meta property="og:image" content="https://muminkuziev.github.io/multilingual-humanizer/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://muminkuziev.github.io/multilingual-humanizer/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Multilingual Humanizer","description":"Claude skill that humanizes AI-generated text in 11 languages.","codeRepository":"https://github.com/muminkuziev/multilingual-humanizer","license":"https://opensource.org/licenses/MIT","programmingLanguage":"Markdown","author":{"@type":"Person","name":"Mumin Kuziev","url":"https://t.me/founder_mk"},"inLanguage":["uz","ru","tr","ar","kk","de","pl","it","fr","es","is","en"]}
+</script>
+<style>
+:root{--ink:#16181d;--mute:#5b6270;--line:#e4e6eb;--acc:#1f6feb;--bg:#fbfbfa}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:880px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}
+h2{font-size:22px;margin:44px 0 12px}
+p.lead{font-size:19px;color:var(--mute);margin:0 0 24px}
+.btn{display:inline-block;padding:11px 18px;border-radius:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;margin-right:10px}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.langs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.langs span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:15px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:15px;background:#fff}td,th{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:#f3f4f6}
+td.bad{color:#9a3412}td.good{color:#166534}
+pre{background:#0f1115;color:#e6e6e6;padding:14px 16px;border-radius:8px;overflow:auto;font-size:14px}
+blockquote{margin:10px 0;padding:10px 14px;border-left:3px solid var(--line);background:#fff}
+footer{margin-top:56px;color:var(--mute);font-size:14px}a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>Multilingual Humanizer</h1>
+<p class="lead">A free, open-source AI text humanizer for Claude. It rewrites ChatGPT-, Claude- or machine-translated text in 11 languages so it reads like a person wrote it, and keeps every fact, name, number and link.</p>
+<a class="btn" href="https://github.com/muminkuziev/multilingual-humanizer">View on GitHub</a><a class="btn alt" href="https://github.com/muminkuziev/multilingual-humanizer/releases">Download</a>
+<div class="langs"><span lang="uz">Oʻzbek</span><span lang="ru">Русский</span><span lang="tr">Türkçe</span><span lang="ar" dir="rtl">العربية</span><span lang="kk">Қазақ</span><span lang="de">Deutsch</span><span lang="pl">Polski</span><span lang="it">Italiano</span><span lang="fr">Français</span><span lang="es">Español</span><span lang="is">Íslenska</span></div>
+
+<h2>Why another humanizer?</h2>
+<p>Most humanizers only know English AI tells. In other languages AI text gives itself away differently: English calques, officialese, the wrong quotation marks, a dash in every sentence, the wrong level of politeness. This skill has one set of universal rules plus a pack for each language. Adding a language is one Markdown file.</p>
+
+<h2>One tell per language</h2>
+<table>
+<tr><th>Lang</th><th>AI writes</th><th>A person writes</th></tr>
+<tr><td>uz</td><td class="bad" lang="uz">Shuni taʼkidlash joizki, toʻlovni amalga oshirish mumkin</td><td class="good" lang="uz">Toʻlash mumkin</td></tr>
+<tr><td>ru</td><td class="bad" lang="ru">Данная платформа является не просто калькулятором, а…</td><td class="good" lang="ru">Калькулятор сразу считает цену и срок</td></tr>
+<tr><td>tr</td><td class="bad" lang="tr">Sipariş müşteri tarafından gerçekleştirilmektedir</td><td class="good" lang="tr">Müşteri sipariş verir</td></tr>
+<tr><td>ar</td><td class="bad" lang="ar" dir="rtl">تم إرسال الطلب من قبل العميل</td><td class="good" lang="ar" dir="rtl">أرسل العميل الطلب</td></tr>
+<tr><td>kk</td><td class="bad" lang="kk">Бұл сізге … мүмкіндік береді</td><td class="good" lang="kk">… жасай аласыз</td></tr>
+<tr><td>de</td><td class="bad" lang="de">Das macht Sinn und spielt eine entscheidende Rolle</td><td class="good" lang="de">Das ist sinnvoll, weil …</td></tr>
+<tr><td>pl</td><td class="bad" lang="pl">Nie wahaj się z nami skontaktować!</td><td class="good" lang="pl">W razie pytań proszę pisać.</td></tr>
+<tr><td>it</td><td class="bad" lang="it">Non esiti a contattarci!</td><td class="good" lang="it">Per domande mi scriva pure.</td></tr>
+<tr><td>fr</td><td class="bad" lang="fr">Cela fait du sens et vous permet de…</td><td class="good" lang="fr">Cela a du sens : vous pouvez…</td></tr>
+<tr><td>es</td><td class="bad" lang="es">Hace sentido. No dude en contactarnos</td><td class="good" lang="es">Tiene sentido. Si tiene dudas, escríbame</td></tr>
+<tr><td>is</td><td class="bad" lang="is">Ekki hika við að hafa samband!</td><td class="good" lang="is">Sendu mér línu ef eitthvað er óljóst.</td></tr>
+</table>
+
+<h2>Install in one minute</h2>
+<pre>git clone https://github.com/muminkuziev/multilingual-humanizer ~/.claude/skills/multilingual-humanizer</pre>
+<p>Claude.ai or Claude desktop: download the ZIP from Releases, then Settings → Capabilities → Skills → Upload skill.</p>
+
+<h2 lang="uz">Oʻzbekcha</h2>
+<p lang="uz">AI matnni insoniylashtirish uchun bepul skill. ChatGPT yoki Claude yozgan matnni odam yozgandek qayta yozadi, faktlar oʻzgarmaydi.</p>
+<h2 lang="ru">По-русски</h2>
+<p lang="ru">Бесплатный хьюманайзер, чтобы очеловечить текст ИИ: убирает канцелярит, кальки с английского и другие признаки нейросети. Факты и цифры не меняются.</p>
+<h2 lang="tr">Türkçe</h2>
+<p lang="tr">Yapay zekâ metnini insanlaştırmak için ücretsiz Claude becerisi. Rakamlar ve isimler değişmez.</p>
+<h2 lang="ar" dir="rtl">بالعربية</h2>
+<p lang="ar" dir="rtl">أداة مجانية لأنسنة نصوص الذكاء الاصطناعي وجعلها طبيعية، مع الحفاظ على الحقائق والأرقام.</p>
+<h2>Deutsch · Polski · Italiano · Français · Español</h2>
+<p><span lang="de">KI-Text menschlich klingen lassen.</span> <span lang="pl">Humanizacja tekstu AI.</span> <span lang="it">Umanizzare un testo IA.</span> <span lang="fr">Humaniser un texte IA.</span> <span lang="es">Humanizar texto de IA.</span></p>
+
+<footer>Created by <a href="https://t.me/founder_mk">Mumin Kuziev</a> · MIT License · <a href="https://github.com/muminkuziev/multilingual-humanizer/blob/main/CONTRIBUTING.md">Add your language</a></footer>
+</main>
+</body>
+</html>

@@ -1,4 +1,4 @@
-# Multilingual Humanizer
+# Multilingual Humanizer: очеловечить текст ИИ на 11 языках
 
 **[Oʻzbekcha](README.uz.md) · Русский · [English](README.md)**
 

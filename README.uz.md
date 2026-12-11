@@ -1,4 +1,4 @@
-# Multilingual Humanizer
+# Multilingual Humanizer: AI matnni 11 tilda insoniylashtirish
 
 **Oʻzbekcha · [Русский](README.ru.md) · [English](README.md)**
 

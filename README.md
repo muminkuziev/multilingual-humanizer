@@ -1,4 +1,4 @@
-# Multilingual Humanizer
+# Multilingual Humanizer: humanize AI text in 11 languages
 
 **[Oʻzbekcha](README.uz.md) · [Русский](README.ru.md) · English**
 
@@ -6,7 +6,7 @@
 
 **Uzbek · Russian · Turkish · Arabic · Kazakh · German · Polish · Italian · French · Spanish · Icelandic** — and one file per new language.
 
-A Claude skill that rewrites AI-sounding text in **any language** so it reads like a person wrote it, without changing the facts.
+A free, open-source **AI text humanizer** for Claude. It rewrites ChatGPT-, Claude- or machine-translated text in **any language** so it reads like a person wrote it, and it keeps every fact, name, number and link unchanged.
 
 Created by **Mumin Kuziev** · [Telegram](https://t.me/founder_mk) · MIT License
 
@@ -100,6 +100,26 @@ What changed: officialese (RU1), "not just X but Y" (U1/RU3), English calques (R
 ## Contributing
 
 Native speakers are the most valuable contributors: review a pack, add real examples, or add a new language. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+
+## Search phrases in each language
+
+| Language | What people search for |
+|---|---|
+| English | AI humanizer, humanize AI text, make ChatGPT text sound human, remove AI writing patterns |
+| Oʻzbek | AI matnni insoniylashtirish, sunʼiy intellekt matnini tabiiy qilish, ChatGPT matnini odamdek yozish |
+| Русский | очеловечить текст ИИ, хьюманайзер текста, убрать признаки нейросети из текста, сделать текст ChatGPT живым |
+| Türkçe | yapay zekâ metnini insanlaştırma, AI metni doğal hale getirme, ChatGPT metnini insan gibi yazma |
+| العربية | أنسنة نصوص الذكاء الاصطناعي، جعل نص ChatGPT طبيعياً |
+| Қазақ | ЖИ мәтінін адамға ұқсату, ChatGPT мәтінін табиғи ету |
+| Deutsch | KI-Text menschlich klingen lassen, KI-Humanizer, ChatGPT-Text natürlicher machen |
+| Polski | humanizacja tekstu AI, tekst z ChatGPT brzmiący naturalnie |
+| Italiano | umanizzare testo IA, rendere naturale un testo di ChatGPT |
+| Français | humaniser un texte IA, rendre un texte ChatGPT naturel |
+| Español | humanizar texto de IA, hacer que un texto de ChatGPT suene humano |
+| Íslenska | gera texta frá gervigreind mannlegri |
+
+Website: https://muminkuziev.github.io/multilingual-humanizer/
 
 ## Credits
 
